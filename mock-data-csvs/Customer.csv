@@ -1,0 +1,50 @@
+CS_Unique_ID,CS_Govt_ID,CS_Govt_ID_Type,CS_Type,CS_First_Name,CS_Middle_Name,CS_Last_Name,CS_Name_Suffix,CS_Entity_Name,CS_Street_Add_Ln1,CS_Street_Add_Ln2,CS_Street_Add_Ln3,CS_City,CS_State,CS_ZIP,CS_Country,CS_Telephone,CS_Email,CS_Outstanding_Debt_Flag,CS_Security_Pledge_Flag
+CUST-001,418-22-9012,SSN,IND,John,A,Smith,,,123 Apple St,,,Scranton,PA,18503,USA,570-555-0101,john.s@email.com,N,N
+CUST-002,88-1234567,TIN,BUS,Jane,,Doe,,Dunder Mifflin,1725 Slough Ave,,,Scranton,PA,18505,USA,570-555-0202,jane.d@email.com,Y,N
+CUST-003,777-11-2222,PPT,IND,Michael,G,Scott,,,400 Lackawanna Ave,,,Scranton,PA,18503,USA,570-555-0303,m.scott@email.com,N,N
+CUST-004,11-2223334,TIN,NFP,Robert,,California,,The Foundation,100 Main St,,,Scranton,PA,18503,USA,570-555-0404,rc@email.com,N,N
+CUST-005,222-33-4444,SSN,IND,Pam,M,Beesly,,,123 Apple St,,,Scranton,PA,18503,USA,570-555-0505,pam.b@email.com,N,N
+CUST-006,333-44-5555,SSN,IND,Jim,H,Halpert,,,123 Apple St,,,Scranton,PA,18503,USA,570-555-0606,jim.h@email.com,N,N
+CUST-007,444-55-6666,SSN,IND,Dwight,K,Schrute,,,Schrute Farms,,,Honesdale,PA,18431,USA,570-555-0707,dwight.s@email.com,N,N
+CUST-008,555-66-7777,SSN,IND,,M,Martin,,,456 Cat Ln,,,Scranton,PA,18503,USA,570-555-0808,angela.m@email.com,,N
+CUST-009,666-77-8888,SSN,IND,Oscar,G,,,,789 Finance Way,,,Scranton,PA,18503,USA,570-555-0909,oscar.m@email.com,N,N
+CUST-010,,INV,IND,Kevin,J,Malone,,,101 Chili Rd,,,Scranton,PA,18503,USA,570-555-1010,kevin.m@email.com,N,N
+CUST-011,666-77-8890,SSN,IND,John,A,Smith,,,124 Apple St,,,Honesdale,AP,18503,INDI,570-555-1011,john.s@email.com,N,N
+CUST-012,666-77-8891,TIN,IND,Jane,,Doe,,Dunder Mifflin,Schrute Farms,,,Scranton,AZ,18503,USA,570-555-1012,jane.d@email.com,Y,N
+CUST-013,666-77-8892,PPT,IND,Michael,G,Scott,,,457 Cat Ln,,,Honesdale,AZA,18503,APA,570-555-1013,m.scott@email.com,N,N
+CUST-014,666-77-8893,TIN,NFP,Robert,,,,The Foundation,790 Finance Way,,,Scranton,PA,18503,USA,570-555-1014,rc@email.com,N,
+CUST-015,666-77-8894,SSN,IND,Pam,M,Beesly,,,102 Chili Rd,,,Honesdale,AP,18503,USA,570-555-1015,pam.b@email.com,N,N
+CUST-016,666-77-8895,SSN,IND,Jim,H,Halpert,,,125 Apple St,,,Scranton,AZ,18503,USA,570-555-1016,jim.h@email.com,,N
+CUST-017,,SSN,IND,Dwight,K,Schrute,,,Schrute Farms,,,Honesdale,AZA,18503,INDI,570-555-1017,dwight.s@email.com,N,N
+CUST-018,666-77-8897,SSN,IND,Angela,M,Martin,,,458 Cat Ln,,,Scranton,PA,18503,USA,570-555-1018,angela.m@email.com,N,N
+CUST-019,666-77-8898,SSN,IND,Oscar,G,Martinez,,,791 Finance Way,,,Honesdale,AP,18503,APA,570-555-1019,oscar.m@email.com,N,N
+CUST-020,666-77-8899,INV,IND,Kevin,J,Malone,,,103 Chili Rd,,,Scranton,AZ,18503,USA,570-555-1020,kevin.m@email.com,N,N
+CUST-021,666-77-8900,SSN,IND,John,A,Smith,,,126 Apple St,,,Honesdale,AZA,18503,USA,570-555-1021,john.s@email.com,N,N
+CUST-022,666-77-8901,TIN,BUS,Jane,,Doe,,Dunder Mifflin,Schrute Farms,,,Scranton,PA,18503,USA,570-555-1022,jane.d@email.com,,N
+CUST-023,666-77-8902,PPT,IND,Michael,G,Scott,,,459 Cat Ln,,,Honesdale,AP,18503,INDI,570-555-1023,m.scott@email.com,N,N
+CUST-024,666-77-8903,TIN,IND,Robert,,,,The Foundation,792 Finance Way,,,Scranton,AZ,18503,USA,570-555-1024,rc@email.com,N,N
+CUST-025,666-77-8904,SSN,TRA,Pam,M,Beesly,,,104 Chili Rd,,,Honesdale,AZA,18503,APA,570-555-1025,pam.b@email.com,N,N
+CUST-026,666-77-8905,SSN,IND,Jim,,Halpert,,,127 Apple St,,,Scranton,PA,18503,USA,570-555-1026,jim.h@email.com,N,
+CUST-027,666-77-8906,SSN,IND,,K,,,,Schrute Farms,,,Honesdale,AP,18503,USA,570-555-1027,dwight.s@email.com,N,N
+CUST-028,666-77-8907,SSN,IND,Angela,M,Martin,,,460 Cat Ln,,,Scranton,AZ,18503,USA,570-555-1028,angela.m@email.com,N,N
+CUST-029,666-77-8908,SSN,IND,Oscar,G,Martinez,,,793 Finance Way,,,Honesdale,AZA,18503,IND,570-555-1029,oscar.m@email.com,N,N
+CUST-030,666-77-8909,INV,IND,Kevin,J,Malone,,,105 Chili Rd,,,Scranton,PA,18503,USA,570-555-1030,kevin.m@email.com,N,N
+CUST-031,666-77-8910,SSN,IND,John,A,Smith,,,128 Apple St,,,Honesdale,AP,18503,APA,570-555-1031,john.s@email.com,N,N
+CUST-032,666-77-8911,TIN,BUS,Jane,,Doe,,Dunder Mifflin,Schrute Farms,,,Scranton,AZ,18503,USA,570-555-1032,jane.d@email.com,,N
+CUST-033,,PPT,IND,Michael,G,Scott,,,461 Cat Ln,,,Honesdale,AZA,18503,USA,570-555-1033,m.scott@email.com,N,N
+CUST-034,666-77-8913,TIN,NFP,Robert,,California,,The Foundation,794 Finance Way,,,Scranton,PA,18503,USA,570-555-1034,rc@email.com,N,N
+CUST-035,666-77-8914,SSN,IND,Pam,M,Beesly,,,106 Chili Rd,,,Honesdale,AP,18503,IND,570-555-1035,pam.b@email.com,N,
+CUST-036,666-77-8915,SSN,IND,Jim,H,Halpert,,,129 Apple St,,,Scranton,AZ,18503,USA,570-555-1036,jim.h@email.com,N,N
+CUST-037,666-77-8916,SSN,IND,,K,Schrute,,,Schrute Farms,,,Honesdale,AZA,18503,APA,570-555-1037,dwight.s@email.com,N,N
+CUST-038,666-77-8917,SSN,IND,Angela,,Martin,,,462 Cat Ln,,,Scranton,PA,18503,USA,570-555-1038,angela.m@email.com,N,N
+CUST-039,666-77-8918,SSN,IND,Oscar,G,Martinez,,,795 Finance Way,,,Honesdale,AP,18503,USA,570-555-1039,oscar.m@email.com,N,N
+CUST-040,666-77-8919,INV,IND,,J,Malone,,,107 Chili Rd,,,Scranton,AZ,18503,USA,570-555-1040,kevin.m@email.com,N,N
+CUST-041,666-77-8920,SSN,IND,John,A,,,,130 Apple St,,,Honesdale,AZA,18503,IND,570-555-1041,john.s@email.com,N,N
+CUST-042,666-77-8921,INV,BUS,Jane,,Doe,,Dunder Mifflin,Schrute Farms,,,Scranton,PA,18503,USA,570-555-1042,jane.d@email.com,Y,N
+CUST-043,,PPT,YOY,Michael,G,Scott,,,463 Cat Ln,,,Honesdale,AP,18503,APA,570-555-1043,m.scott@email.com,N,N
+CUST-044,666-77-8923,TIN,IND,Robert,,California,,The Foundation,796 Finance Way,,,Scranton,AZ,18503,USA,570-555-1044,rc@email.com,N,N
+CUST-045,666-77-8924,SSN,IND,Pam,M,Beesly,,,108 Chili Rd,,,Honesdale,AZA,18503,USA,570-555-1045,pam.b@email.com,N,
+CUST-046,666-77-8925,SSN,IND,Jim,H,Halpert,,,131 Apple St,,,Scranton,PA,18503,USA,570-555-1046,jim.h@email.com,N,N
+CUST-047,666-77-8926,SSN,IND,Dwight,K,Schrute,,,Schrute Farms,,,Honesdale,AP,18503,INDIA,570-555-1047,dwight.s@email.com,N,N
+CUST-048,666-77-8927,SSN,IND,Angela,M,,,,464 Cat Ln,,,Scranton,AZ,18503,USAA,570-555-1048,angela.m@email.com,N,N
+CUST-049,666-77-8928,SSN,IND,Oscar,G,Martinez,,,797 Finance Way,,,Honesdale,AZA,18503,APA,570-555-1049,oscar.m@email.com,N,N

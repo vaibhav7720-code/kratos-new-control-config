@@ -1,0 +1,45 @@
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ── Environment / secrets ─────────────────────────────────────
+backend/.env
+.env
+*.env
+*.env.local
+
+# ── Metadata snapshots (re-generated on ingest) ───────────────
+metadata_output/
+
+# ── Node / frontend ───────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── Old UI build artefacts ────────────────────────────────────
+final-ui-v1/
+
+# ── Credentials / scratch files ───────────────────────────────
+cred
+cred/
+*.cred
+*.credentials
+
+# ── OS / editor ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo

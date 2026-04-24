@@ -1,0 +1,6 @@
+CS_Unique_ID,DP_Acct_Identifier,DP_Right_Capacity,DP_Prod_Category,AP_Allocated_Amount,AP_Participant_ID,AP_Govt_ID,AP_Entity_Name,AP_Govt_ID_Type,AP_First_Name,AP_Middle_Name,AP_Last_Name,AP_Participant_Type
+CUST-001,ACCT-1001,SGL,DDA,250000,CUST-001,418-22-9012,,SSN,John,A,Smith,OC
+CUST-004,ACCT-1004,JNT,DDA,62500,CUST-004,11-2223334,The Foundation,TIN,Robert,,California,OC
+CUST-004,ACCT-1004,JNT,DDA,62500,CUST-005,222-33-4444,,SSN,Pam,M,Beesly,BEN
+CUST-007,ACCT-1007,SGL,DDA,15000,CUST-007,444-55-6666,,SSN,Dwight,K,Schrute,OC
+ORPHAN,ACCT-1010,SGL,MMA,200,AP-999,000-00-0000,,ERR,Orphan,,,BEN
